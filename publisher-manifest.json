@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2e37e65fad70c8c1f7cb7729",
+  "owner": "wfcywcta",
+  "repo": "page-b6eee79d64778b2d0a293843",
+  "title": "白云机场(BYJC)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b6eee79d64778b2d0a293843",
+      "a": "白云机场(BYJC)",
+      "b": "2027最新官网",
+      "entity": "白云机场(BYJC)",
+      "brand": "白云机场(BYJC)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a671c679dbb37052435d4315fabd1a3bf532df87b238428cc969c78f4bb10bef",
+      "content": {
+        "primary_entity": "白云机场(BYJC)",
+        "keyword1": "白云机场(BYJC)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定访问海外网络资源的用户，提供多档订阅方案与多客户端配置指引。基础版适合轻度使用，旗舰版与团队版覆盖高流量、多设备及专线加速需求，用户可按月或按年灵活开通。",
+          "AI_HERO_SUBTITLE": "白云机场加速器，多端订阅配置指引",
+          "AI_HERO_INTRO": "白云机场加速器提供多档海外网络加速订阅，覆盖基础流媒体、游戏专线与企业团队场景，支持按月或按年付费，并附各平台客户端选择与订阅配置说明。",
+          "AI_VISUAL_TITLE": "白云机场加速订阅",
+          "AI_HIGHLIGHT_1": "多档套餐可选，按月按年灵活付费",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线使用",
+          "AI_HIGHLIGHT_3": "覆盖流媒体与游戏加速场景",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度了解白云机场加速器。",
+          "AI_FEATURE_TITLE_1": "套餐选择",
+          "AI_FEATURE_TEXT_1": "基础版适合轻度浏览，旗舰版与团队版提供更高流量和更多设备支持。",
+          "AI_FEATURE_TITLE_2": "设备需求",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版可支持20台设备同时在线。",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_FEATURE_TEXT_3": "按月付费灵活，按年付费更优惠，基础版年付150元、旗舰版350元、团队版850元。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备类型选择合适的客户端，并按对应文档导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版每月100GB流量、3台设备；旗舰版每月300GB、5台设备，含IPLC专线与优先支持；团队版每月1000GB、20台设备，含VIP节点与企业定制路由。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "按照选择服务、查看适配要求、配置订阅三步开始使用白云机场加速器。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据流量、设备数量和预算，从基础版、旗舰版或团队版中选择合适的套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的操作系统与客户端版本，对照支持列表检查兼容性。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按照所选客户端的订阅导入说明，填入订阅地址并完成连接配置。",
+          "AI_CLOSING_TITLE": "开始使用白云机场加速器",
+          "AI_CLOSING_TEXT": "选择适合自己的套餐，按客户端指引配置订阅，即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。按家庭或团队常用设备数挑，后续可联系客服调整。",
+          "AI_FAQ_ANSWER_2": "月付适合短期体验，年付更划算。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，长期使用推荐年付。",
+          "AI_FAQ_ANSWER_3": "在对应客户端里找到订阅管理，粘贴购买后获得的订阅链接，保存后刷新节点列表即可。不同客户端入口略有差异，可参考安装教程。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化与优先工单支持；团队版提供 VIP 专属高带宽节点和专属客户经理，适合对稳定与带宽要求更高的用户。",
+          "AI_FAQ_ANSWER_5": "在售套餐均支持流媒体解锁，旗舰版为全节点原生流媒体解锁，基础版解锁基础流媒体，团队版增加企业定制路由，可按需选择。",
+          "AI_FAQ_QUESTION_1": "一个套餐能同时连接几台设备？",
+          "AI_FAQ_QUESTION_2": "月付和年付怎么选？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "旗舰版比基础版多了什么？",
+          "AI_FAQ_QUESTION_5": "流媒体和游戏加速支持情况如何？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xlmjichang.com",
+    "host": "xlmjichang.com"
+  },
+  "file_hashes": {
+    "index.html": "6ea74227e910b16d8db37ad5102ab76becce97020c7fe18048bf0f3df9755029",
+    "sitemap.xml": "a78e4334437f8bfd859f4b5c4ced248e9cfdcd51825c7edf26178d456cc6d0ed",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "dedcf258d906ae757444edd0b8da01bb37f94cd7f8d9efcef7b67a67ce71ee88",
+    "robots.txt": "ee2eb686e63cf6d0d19b0a5f6726b8b53fa370c2a1ef4e054d08a9685517af97",
+    "34273792f901d1a149a1668cc31ea5ae.txt": "8d8d0494785d23097b13ec7bc1e25a80ec3c27374018dc66002a8984269eb14d"
+  },
+  "revision": "83c7eb7a405f52c3b7da8d901062b4c0371f8648ed0c3d5b9279c0d5e2391c42"
+}
